@@ -1,0 +1,15 @@
+erDiagram
+    STUDENTS ||--o{ ENROLLMENTS : has
+    SECTIONS ||--o{ ENROLLMENTS : contains
+    COURSES ||--o{ SECTIONS : offers
+    ACADEMIC_TERMS ||--o{ SECTIONS : schedules
+    INSTRUCTORS ||--o{ INSTRUCTOR_ASSIGNMENTS : assigned
+    SECTIONS ||--o{ INSTRUCTOR_ASSIGNMENTS : has
+    SECTIONS ||--o{ CLASS_SESSIONS : schedules
+    CLASS_SESSIONS ||--o{ ATTENDANCE : records
+    STUDENTS ||--o{ ATTENDANCE : receives
+    SECTIONS ||--o{ ASSESSMENTS : includes
+    ASSESSMENTS ||--o{ SUBMISSIONS : receives
+    STUDENTS ||--o{ SUBMISSIONS : makes
+    SUBMISSIONS ||--o| GRADES : receives
+    GRADES ||--o{ GRADE_AUDIT : tracks

@@ -1,0 +1,7 @@
+Important:
+- This is a database-focused starter repository based on the supplied project report.
+- The sample data is fictional demonstration data; example email addresses are placeholders.
+- SQL is written for MySQL 8.0+.
+- The SQL constraints enforce table-level rules. Cross-table business rules such as checking active enrollment before attendance/grade entry may require application logic, triggers, or stored procedures.
+- The ER_Diagram.mmd file can be rendered by a Mermaid-compatible Markdown viewer.
+- Do not claim that a web/mobile application exists unless you build it separately.
